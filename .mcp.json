@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ukdigger": {
+      "command": "uv",
+      "args": ["run", "--no-config", "--script", "${CLAUDE_PLUGIN_ROOT}/server/server.py"],
+      "env": {
+        "COMPANIES_HOUSE_API_KEY": "${user_config.companies_house_api_key}",
+        "EPC_BEARER_TOKEN": "${user_config.epc_bearer_token}"
+      }
+    }
+  }
+}

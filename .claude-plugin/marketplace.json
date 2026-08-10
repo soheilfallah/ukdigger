@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "soheil-ukdigger",
+  "owner": {
+    "name": "Soheil",
+    "url": "https://github.com/soheilfallah"
+  },
+  "description": "UK government data tooling: catalogue discovery, Companies House, EPC, and per-sector dig commands.",
+  "plugins": [
+    {
+      "name": "ukdigger",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/soheilfallah/ukdigger.git"
+      },
+      "displayName": "UK Digger",
+      "version": "0.1.0",
+      "description": "Direct line into UK government data and services, one command per sector.",
+      "repository": "https://github.com/soheilfallah/ukdigger",
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "keywords": ["uk", "government", "api", "open-data"]
+    }
+  ]
+}

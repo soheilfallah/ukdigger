@@ -1,0 +1,29 @@
+{
+  "name": "ukdigger",
+  "displayName": "UK Digger",
+  "version": "0.1.0",
+  "description": "Global UK Government digger: direct line into UK gov data — company register, EPC, immigration guidance, crime, parliament, legislation, property, transport, statistics — via the api.gov.uk catalogue plus keyed Companies House and EPC access. One command per sector.",
+  "author": {
+    "name": "Soheil Fallah",
+    "url": "https://github.com/soheilfallah"
+  },
+  "homepage": "https://github.com/soheilfallah/ukdigger",
+  "repository": "https://github.com/soheilfallah/ukdigger",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": ["uk", "government", "api", "companies-house", "epc", "immigration", "parliament", "open-data"],
+  "mcpServers": "./.mcp.json",
+  "userConfig": {
+    "companies_house_api_key": {
+      "type": "string",
+      "title": "Companies House API key",
+      "description": "Optional. Free REST API key from developer.company-information.service.gov.uk. Enables search_companies/get_company (live company register). Leave blank to use catalogue + open tools only.",
+      "sensitive": true
+    },
+    "epc_bearer_token": {
+      "type": "string",
+      "title": "EPC bearer token",
+      "description": "Optional. Free bearer token from get-energy-performance-data.communities.gov.uk (GOV.UK One Login). Enables search_epc (Energy Performance Certificates). Leave blank to skip.",
+      "sensitive": true
+    }
+  }
+}
