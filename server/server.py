@@ -35,9 +35,13 @@ import httpx
 from mcp.server.fastmcp import FastMCP
 
 try:
-    from dotenv import load_dotenv
+    from dotenv import dotenv_values
 
-    load_dotenv(Path(__file__).with_name(".env"), override=False)
+    # Fill gaps only: a non-empty real env var (e.g. from plugin userConfig)
+    # always wins; blank-string vars don't mask a local .env.
+    for _k, _v in dotenv_values(Path(__file__).with_name(".env")).items():
+        if _v and not os.getenv(_k):
+            os.environ[_k] = _v
 except ModuleNotFoundError:
     pass
 
