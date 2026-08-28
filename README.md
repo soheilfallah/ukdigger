@@ -71,5 +71,4 @@ key is configured.
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE) — free for personal and
-noncommercial use; commercial use requires permission.
+[MIT](LICENSE)

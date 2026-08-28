@@ -9,7 +9,7 @@
   },
   "homepage": "https://github.com/soheilfallah/ukdigger",
   "repository": "https://github.com/soheilfallah/ukdigger",
-  "license": "PolyForm-Noncommercial-1.0.0",
+  "license": "MIT",
   "keywords": ["uk", "government", "api", "companies-house", "epc", "immigration", "parliament", "open-data"],
   "mcpServers": "./.mcp.json",
   "userConfig": {

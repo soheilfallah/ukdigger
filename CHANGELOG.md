@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- License changed from PolyForm Noncommercial 1.0.0 to MIT.
+
 ## 0.1.0 — 2026-08-10
 
 Initial public release.
