@@ -17,7 +17,7 @@
       "version": "0.1.0",
       "description": "Direct line into UK government data and services, one command per sector.",
       "repository": "https://github.com/soheilfallah/ukdigger",
-      "license": "PolyForm-Noncommercial-1.0.0",
+      "license": "MIT",
       "keywords": ["uk", "government", "api", "open-data"]
     }
   ]
